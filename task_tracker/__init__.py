@@ -13,7 +13,7 @@ from .config import (
     TestingConfig, 
 )
 
-def create_app(config_name):
+def create_app(config_name="development"):
     app = Flask(__name__)
     config_map = {
         "development": DevelopmentConfig,

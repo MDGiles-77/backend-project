@@ -6,3 +6,8 @@ bp = Blueprint("main", __name__)
 def home():
     
     return jsonify({"message": "hello"})
+
+@bp.get("/health")
+def health():
+
+    return jsonify({"status": "200 OK"})
