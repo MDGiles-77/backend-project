@@ -1,6 +1,6 @@
 from flask import Blueprint, g, jsonify, request
 from sqlalchemy.exc import IntegrityError
-from .models import User
+from .models import User, Task
 from .extensions import db
 from werkzeug.security import check_password_hash, generate_password_hash
 from .auth_utils import issue_token, require_auth
@@ -146,3 +146,4 @@ def update_me():
                        "timezone": user.timezone,
                        "bio": user.bio})
     
+

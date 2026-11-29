@@ -64,3 +64,8 @@ Response: 401 UNAUTHORIZED with {"error":"invalid username or password"}
 curl -i -X POST http://127.0.0.1:5000/login
  -H "Content-Type: application/json"
  -d '{"username_email": "test@example.com", "password": "WRONG-PASSWORD"}'
+
+Core resource: Task (id, title, status, user_id FK → user.id; all required)
+Migrations: latest revision 6a608ff7def7_add_task_model applied to sqlite:///dev.db
+Verified tables: user, task
+
