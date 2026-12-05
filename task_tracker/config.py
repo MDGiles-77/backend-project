@@ -14,3 +14,6 @@ class DevelopmentConfig(Config):
    
 class TestingConfig(Config):
     TESTING = True
+
+class DockerConfig(Config):
+    DEBUG = False   

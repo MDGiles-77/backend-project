@@ -1,3 +1,5 @@
+import os
+
 from flask import Flask
 from .extensions import db
 from flask_migrate import Migrate
@@ -10,6 +12,9 @@ migrate = Migrate()
 load_dotenv()
 
 def create_app(config_class=DevelopmentConfig):
+    mode = os.environ.get("APP_CONFIG")
+    if mode == "docker":
+        config_class = DockerConfig
     app = Flask(__name__)
     app.config.from_object(config_class)
     
