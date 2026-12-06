@@ -5,7 +5,7 @@ from .extensions import db
 from flask_migrate import Migrate
 from .routes import bp as main_bp
 from dotenv import load_dotenv     
-from .config import Config, DevelopmentConfig, TestingConfig
+from .config import Config, DevelopmentConfig, TestingConfig, DockerConfig
 from .tasks_blueprint import tasks_bp
 
 migrate = Migrate()
